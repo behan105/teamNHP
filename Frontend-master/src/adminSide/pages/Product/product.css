@@ -1,0 +1,65 @@
+.img__product--admin{
+    width: 70px;
+    height: 70px;
+    border-radius:50%;
+}
+
+.css-x4ghuj-MuiDataGrid-roo .MuiDataGrid-row{
+    min-height: 80px;
+}
+
+/* CSS cho trạng thái sản phẩm */
+.status-out-of-stock {
+    color: #d32f2f !important;
+    font-weight: bold;
+    background-color: #ffebee;
+    padding: 4px 8px;
+    border-radius: 4px;
+    border: 1px solid #ffcdd2;
+}
+
+.status-in-stock {
+    color: #2e7d32 !important;
+    background-color: #e8f5e8;
+    padding: 4px 8px;
+    border-radius: 4px;
+    border: 1px solid #c8e6c9;
+}
+
+.status-low-stock {
+    color: #f57c00 !important;
+    background-color: #fff3e0;
+    padding: 4px 8px;
+    border-radius: 4px;
+    border: 1px solid #ffcc02;
+}
+
+/* CSS cho thông báo cảnh báo */
+.warning-notification {
+    background-color: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 5px;
+    color: #856404;
+    padding: 10px;
+    margin: 0px 20px 10px 20px;
+}
+
+/* CSS cho nút lọc */
+.filter-buttons {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+/* CSS cho thông báo không có sản phẩm */
+.no-products-message {
+    text-align: center;
+    padding: 50px;
+    color: #666;
+    font-size: 16px;
+}
+
+.no-products-icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+}

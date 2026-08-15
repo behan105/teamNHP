@@ -1,0 +1,19 @@
+# Frontend (React)
+Frontend-master/node_modules/
+Frontend-master/build/
+Frontend-master/.env
+Frontend-master/.vs/
+Frontend-master/.claude/
+
+# Backend (ASP.NET Core)
+backend/backend/bin/
+backend/backend/obj/
+backend/.vs/
+backend/backend/appsettings.json
+backend/backend/appsettings.*.json
+!backend/backend/appsettings.Example.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.user

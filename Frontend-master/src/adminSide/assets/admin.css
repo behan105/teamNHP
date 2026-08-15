@@ -1,0 +1,60 @@
+.admin-page {
+	padding: 20px;
+	background-color: #f5f7fb;
+}
+
+.admin-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin: 20px;
+}
+
+.admin-title {
+	margin: 0;
+	font-size: 22px;
+	font-weight: 700;
+	color: #1f2937;
+}
+
+.admin-actions {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.admin-card {
+	background: #ffffff;
+	border-radius: 12px;
+	box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+	padding: 16px;
+	margin: 0 20px 20px 20px;
+}
+
+/* Ant table polish */
+.admin-card .ant-table-wrapper .ant-table {
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+.admin-card .ant-table-thead > tr > th {
+	background-color: #f9fafb !important;
+	color: #374151 !important;
+	font-weight: 600 !important;
+}
+
+.admin-card .ant-table-tbody > tr:hover > td {
+	background: #fafafa;
+}
+
+/* Search input */
+.admin-search {
+	min-width: 260px;
+}
+
+/* Utility */
+.mt-16 { margin-top: 16px; }
+.mb-0 { margin-bottom: 0; }
+.w-100 { width: 100%; }
+
+
